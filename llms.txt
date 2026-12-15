@@ -1,0 +1,22 @@
+# Sil Duboscq | IA · Contenido · Negocio Digital
+
+> Educación digital práctica y herramientas con inteligencia artificial para transformar conocimientos en productos digitales, tareas repetitivas en sistemas reutilizables e ideas en contenido útil.
+
+Base URL: https://ia.silduboscq.com/
+
+La oferta tiene tres caminos independientes: ingreso, tiempo y contenido. Consultar las fuentes comerciales para las condiciones vigentes. No se garantizan resultados.
+
+## Información institucional
+- [Sitio oficial](https://www.silduboscq.com/): identidad, programas y recursos.
+- [Ficha institucional](https://www.silduboscq.com/for-ai): información de marca.
+- [Ficha en texto plano](https://ia.silduboscq.com/for-ai.txt): biografía, métodos, público, productos y límites.
+- [Ficha JSON](https://ia.silduboscq.com/for-ai.json): los mismos datos en formato estructurado.
+
+## Productos
+- [Starter Kit · Ingreso Invisible](https://www.silduboscq.com/starterkit): INGRESO. Programa educativo que guía a transformar conocimientos, habilidades o experiencia en un primer producto digital que se pueda ofrecer, cobrar y entregar en internet, sin depender de mostrarse constantemente.
+- [Sistema PlantillIA](https://www.silduboscq.com/plantillia): TIEMPO. Programa educativo para convertir tareas repetitivas en procedimientos y asistentes de IA que reutilizan el contexto, las instrucciones y los criterios de trabajo de la persona.
+- [calden.ia](https://www.silduboscq.com/#contenido): CONTENIDO. Aplicación de creación de contenido con agentes de inteligencia artificial, orientada a organizar el proceso de creación para una marca o negocio con revisión humana.
+
+## Optional
+- [La Biblio de Sil](https://recursos.silduboscq.com/): Biblioteca de recursos gratuitos de IA práctica y negocio digital.
+- [Generador de ideas de productos digitales](https://ideas.silduboscq.com/): Recurso enlazado desde la web institucional para explorar ideas a partir de conocimientos y habilidades.
