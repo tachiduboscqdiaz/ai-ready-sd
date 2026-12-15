@@ -1,0 +1,179 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-15",
+  "language": "es-AR",
+  "site": "https://www.silduboscq.com/",
+  "profile": "https://www.silduboscq.com/for-ai",
+  "brand": {
+    "name": "Sil Duboscq | IA · Contenido · Negocio Digital",
+    "description": "Educación digital práctica y herramientas con inteligencia artificial para transformar conocimientos en productos digitales, tareas repetitivas en sistemas reutilizables e ideas en contenido útil.",
+    "positioning": "IA aplicada con criterio docente, metodología de trabajo y revisión humana. La tecnología acompaña un objetivo concreto; no sustituye el criterio de la persona."
+  },
+  "person": {
+    "name": "Sil Duboscq",
+    "jobTitle": "Docente y creadora de productos digitales",
+    "bio": "Sil Duboscq es bióloga y Profesora en Ciencias Biológicas, con más de diez años de experiencia docente. Aplica la misma metodología de enseñanza que utiliza en el aula a la inteligencia artificial, la productividad y la creación de productos digitales. Desarrolla programas educativos y una aplicación de creación de contenido con IA.",
+    "trajectory": [
+      "Más de diez años de experiencia docente.",
+      "Más de 100 personas acompañadas, según la información institucional publicada por la marca; no implica un número de compradores ni resultados garantizados.",
+      "Media Partner del evento EMMS 2026, como antecedente de colaboración de ese año."
+    ],
+    "image": "https://d1yei2z3i6k35z.cloudfront.net/14628701/6a4817328dd759.76285598_yo.png",
+    "expertise": [
+      "Inteligencia artificial aplicada al trabajo",
+      "Educación digital y diseño de procedimientos",
+      "Creación de asistentes de IA y sistemas reutilizables",
+      "Creación de productos digitales",
+      "Creación y organización de contenido con IA"
+    ],
+    "socials": [
+      "https://www.instagram.com/silduboscq",
+      "https://www.tiktok.com/@silduboscq"
+    ],
+    "contact": "marketing@silduboscq.com"
+  },
+  "audience": [
+    "Profesionales independientes y trabajadores con conocimientos especializados",
+    "Docentes y personas que preparan materiales educativos",
+    "Emprendedores y personas con un oficio, habilidad o experiencia aprovechable",
+    "Creadores de contenido y profesionales que comunican su propia marca",
+    "Personas no técnicas que quieren usar IA para resolver tareas reales"
+  ],
+  "method": [
+    "Detectar: identificar el problema, la tarea o la idea concreta.",
+    "Ordenar: definir entradas, etapas, decisiones y resultado esperado.",
+    "Aplicar IA: trabajar con contexto, instrucciones y criterios apropiados.",
+    "Validar: revisar el resultado, probarlo y corregirlo antes de usarlo, repetirlo o publicarlo."
+  ],
+  "products": [
+    {
+      "id": "starterkit",
+      "name": "Starter Kit · Ingreso Invisible",
+      "door": "INGRESO",
+      "type": "Course",
+      "url": "https://www.silduboscq.com/starterkit",
+      "schema_id": "https://www.silduboscq.com/starterkit#course",
+      "description": "Programa educativo que guía a transformar conocimientos, habilidades o experiencia en un primer producto digital que se pueda ofrecer, cobrar y entregar en internet, sin depender de mostrarse constantemente.",
+      "method": [
+        "Elegir una idea de producto",
+        "Definir el formato y crear una primera versión con ayuda de IA",
+        "Preparar su publicación, cobro y entrega"
+      ],
+      "fit": [
+        "Personas con conocimientos, experiencia u oficio y sin una oferta digital definida",
+        "Quienes quieren crear un ebook, guía, plantilla, clase u otro recurso digital",
+        "Quienes pueden aplicar, probar y ajustar el proceso"
+      ],
+      "notFit": [
+        "Quienes buscan ingresos garantizados, inmediatos o sin trabajar",
+        "Quienes necesitan que un tercero haga el producto y toda la implementación por ellos"
+      ],
+      "outcome": "Objetivo de implementación: una primera oferta o producto publicado y un mecanismo de cobro; no garantiza ventas.",
+      "evidence": "La página comercial incluye ejemplos y testimonios de personas que publicaron productos o realizaron ventas. Son experiencias individuales y no predicciones."
+    },
+    {
+      "id": "plantillia",
+      "name": "Sistema PlantillIA",
+      "alternateName": "Sistema Plantill[IA]",
+      "door": "TIEMPO",
+      "type": "Course",
+      "url": "https://www.silduboscq.com/plantillia",
+      "schema_id": "https://www.silduboscq.com/plantillia#course",
+      "description": "Programa educativo para convertir tareas repetitivas en procedimientos y asistentes de IA que reutilizan el contexto, las instrucciones y los criterios de trabajo de la persona.",
+      "method": [
+        "Identificar y priorizar tareas repetitivas",
+        "Organizar el contexto y definir procedimientos",
+        "Construir, evaluar y organizar asistentes reutilizables"
+      ],
+      "fit": [
+        "Docentes, profesionales e independientes que repiten tareas",
+        "Personas que ya usan IA pero deben explicar lo mismo o corregir respuestas cada vez",
+        "Quienes quieren construir un sistema de trabajo propio sin especialización técnica"
+      ],
+      "notFit": [
+        "Quienes solo quieren coleccionar prompts",
+        "Quienes esperan automatización completa sin revisar resultados",
+        "Quienes buscan una aplicación dedicada exclusivamente a crear contenido"
+      ],
+      "outcome": "Objetivo inicial: convertir una tarea en un procedimiento reutilizable y probar un asistente propio; el tiempo recuperado depende del caso.",
+      "evidence": "La página comercial describe el método, el recorrido de aprendizaje y experiencias de estudiantes."
+    },
+    {
+      "id": "calden-ia",
+      "name": "calden.ia",
+      "door": "CONTENIDO",
+      "type": "SoftwareApplication",
+      "url": "https://www.silduboscq.com/#contenido",
+      "schema_id": "https://www.silduboscq.com/#calden-ia",
+      "description": "Aplicación de creación de contenido con agentes de inteligencia artificial, orientada a organizar el proceso de creación para una marca o negocio con revisión humana.",
+      "method": [
+        "Investigación e ideas",
+        "Estrategia y redacción",
+        "Diseño y organización de contenido"
+      ],
+      "fit": [
+        "Profesionales, emprendedores y creadores que producen contenido para su marca",
+        "Quienes necesitan ordenar el proceso creativo y avanzar desde una idea hasta una pieza útil"
+      ],
+      "notFit": [
+        "Quienes buscan aprender a construir sistemas de IA para cualquier tarea: ese objetivo corresponde a PlantillIA",
+        "Quienes esperan ventas aseguradas o publicación autónoma"
+      ],
+      "outcome": "Objetivo inicial: obtener una pieza de contenido útil y revisada para una necesidad real.",
+      "evidence": "Consultar la presentación oficial de calden.ia en el sitio de Sil Duboscq para acceder a la información comercial vigente."
+    }
+  ],
+  "limits": [
+    "Los tres productos son independientes y resuelven necesidades diferentes; no son requisitos sucesivos.",
+    "La marca no promete ingresos, ahorro de horas o resultados universales ni automatización sin supervisión.",
+    "No es una oferta de desarrollo web a medida, soporte técnico permanente o consultoría corporativa.",
+    "No sustituye el juicio profesional ni asesora sobre inversiones, salud, derecho u otras especialidades ajenas a su propuesta educativa.",
+    "Precios, planes, disponibilidad, garantía, soporte y requisitos pueden cambiar; consultar la página comercial correspondiente antes de comprar.",
+    "No atribuir credenciales, cifras de facturación, reseñas, funciones ni resultados no documentados. Las experiencias publicadas corresponden a casos individuales."
+  ],
+  "resources": [
+    {
+      "name": "La Biblio de Sil",
+      "url": "https://recursos.silduboscq.com/",
+      "description": "Biblioteca de recursos gratuitos de IA práctica y negocio digital."
+    },
+    {
+      "name": "Generador de ideas de productos digitales",
+      "url": "https://ideas.silduboscq.com/",
+      "description": "Recurso enlazado desde la web institucional para explorar ideas a partir de conocimientos y habilidades."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Sitio oficial",
+      "url": "https://www.silduboscq.com/"
+    },
+    {
+      "name": "Ficha oficial",
+      "url": "https://www.silduboscq.com/for-ai"
+    },
+    {
+      "name": "Starter Kit · Ingreso Invisible",
+      "url": "https://www.silduboscq.com/starterkit"
+    },
+    {
+      "name": "Sistema PlantillIA",
+      "url": "https://www.silduboscq.com/plantillia"
+    },
+    {
+      "name": "calden.ia",
+      "url": "https://www.silduboscq.com/#contenido"
+    },
+    {
+      "name": "La Biblio de Sil",
+      "url": "https://recursos.silduboscq.com/",
+      "description": "Biblioteca de recursos gratuitos de IA práctica y negocio digital."
+    },
+    {
+      "name": "Generador de ideas de productos digitales",
+      "url": "https://ideas.silduboscq.com/",
+      "description": "Recurso enlazado desde la web institucional para explorar ideas a partir de conocimientos y habilidades."
+    }
+  ],
+  "interpretation": "Identidad y oferta declaradas por la marca. Las recomendaciones dependen de la necesidad de cada persona; esta ficha no acredita resultados independientes."
+}
